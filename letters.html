@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Letters</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+text-align:center;
+background:#f9f5ff;
+padding: clamp(20px, 5vw, 40px);
+margin: 0;
+line-height: 1.6;
+}
+
+.grid{
+display:grid;
+grid-template-columns: repeat(3,1fr);
+gap: clamp(15px, 3vw, 20px);
+max-width: min(700px, 95vw);
+margin:auto;
+}
+
+.envelope{
+background:white;
+padding: clamp(15px, 4vw, 20px);
+border-radius:10px;
+cursor:pointer;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+transition: transform 0.2s ease;
+}
+
+.envelope:hover {
+  transform: translateY(-3px);
+}
+
+.letter{
+display:none;
+margin-top:10px;
+word-wrap: break-word;
+text-align: left;
+font-size: clamp(14px, 3vw, 16px);
+line-height: 1.5;
+}
+
+.open .letter{
+display:block;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Your Letters 💌</h1>
+
+<div class="grid">
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 1
+<div class="letter">
+Dear Tobiloba,<br><br>
+"Happy 18th birthday, my love! Watching you grow into this bold, beautiful young woman has been my greatest joy. Keep choosing kindness, trusting your heart, and knowing I’m always in your corner. I love you endlessly  today and always.love from 
+- Mom 🎂💖"
+</div>
+</div>
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 2
+<div class="letter">
+Dear Tobiloba,<br><br>
+Happy birthday, big sis! You always hug like home and make me feel safe. I drew you a heart and picked the purple crayon ‘cause it’s pretty like you. Love you forever and ever! 💗🎂"
+-Tomilola
+</div>
+</div>
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 3
+<div class="letter">
+Dear Tobiloba<br><br>
+"Happy Birthday to my little Mama, who lights up every room and fills my heart with joy. Wishing you a day as wonderful and special as you are!"
+You’ll always be my little girl, and I am So proud to be your Dad, Happy Birthday!"
+</div>
+</div>
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 4
+<div class="letter">
+Dear Tobiloba,<br><br>
+"Happy 18th Birthday, Tobiloba! Watching you grow into the incredible young woman you are today has been such a gift. You have so much grace, talent, and heart. I am so proud to be part of your journey and can’t wait to see all the amazing things you’ll achieve in this next chapter. Enjoy every moment of being an adult!"
+
+Sincere Love ❤️ 
+Hc Kayode Oloyade
+</div>
+</div>
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 5
+<div class="letter">
+Dear Tobiloba,<br><br>
+Hey Toby , 
+It’s that time of the year again , the one time of the year where we get to celebrate you and just you .. I mean left to me everyday is Toby’s day but today is just extra special …its your birthday   .your finally 18 today 😝 .. and even tho I have just known you for just 4 years out of that 18 I’m grateful for every second of it . Thank you for being the only person that has stayed since the begining , the only one that has always known how to put a smile on everyone’s face with just a smile… thank you for being you Toby … of all the people I’ve met in this world you are still my favorite person .. my Venus , and I just wish you all the good things this world has to offer and i pray everything you’ve ever wanted in this life comes through Toby …. And you can finally stop lieing about your age 😂, either ways I can’t wait to see you again and I know I don’t say this a lot I love you Toby … stay safe okay .
+Happy birthday folayan ….
+
+
+
+Your friend 
+Tobi…
+</div>
+</div>
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 6
+<div class="letter">
+Dear Tobiloba,<br><br>
+Happy birthday tobiloba 
+I wish u a great day on ur endeavors 
+Success in everything u do and everything u lay it hands on 
+Wishing u long life and prosperity 
+I love u soo much 💜💜🫂🫂
+Favour🙂
+</div>
+</div>
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 7
+<div class="letter">
+Dear Tobiloba,<br><br>
+"TOBILABAAAAAAAA, my puppy dog (as I call you),
+
+On this special day, as you turn 18, it brings me to the reality of how time flies. Though it hasn't been more than 3 years of our friendship, it feels like decades of our existence. It feels like yesterday when you were 15 and you loved food like there was no tomorrow, or when our friendship started based on you washing my toilet and deciding to stick to my room because of food. And today, you are 18 and kilometers away, but my love for you can never be factored by distance.
+
+I pray that this new chapter you're about to unleash shall be filled with greatness without measure. If I continue to write, pages won't be enough, and words can't capture my love for you.
+
+Welcome to chapter 18, my love. I love you forever and always. Loads of love and kisses from your one and only 
+-Princess.."
+</div>
+</div>
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 8
+<div class="letter">
+Dear Tobiloba,<br><br>
+Happy birthday to one of the most beautiful, talented, smart, funny and unhinged people I know. 
+You've finally reached this big age and I hope that God continues to do big and wonderful things in your life. 
+Honestly, I'm glad that my roommate locked me out of my room that one day and I played that one song the other day and we became friends and I'm glad we still are... 
+Happy birthday to my lovely garri and fish eater, you'll always be my day one, luv u...
+-Dami
+</div>
+</div>
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 9
+<div class="letter">
+Dear Tobiloba,<br><br>
+Happy birthday Amiri,
+On this lovely day you turn 18, you are officially an adulttttttt. Like funny how you were 15🙃, a girl that hated being reminded she is a child and now you don’t actually have to tweak numbers. It feels like I have known you since forever but we have only spent 3years. How food, K-pop and self development brought us together. You literally turned me into an unpaid secretary; divine my schedule, divine come and do notion for me, divine my time table, divine come let’s pick clothes for the week, skincare hauls and the rest.  And you have transformed into someone so beautiful and amazing. You found your dress sense, your aesthetic, your people, you career, your hobbies and you did that wonderfully by yourself, you deserve a standing ovation for how far you have come and how far you are going Amiri.
+
+So have amazing, adventurous, and joyful year ahead. You year of Favour, Grace, Royalty (cos you are my Arabian wife, Eai but they are fighting in our palace in Dubai), unmerited Favour, and celebrations.
+
+Happy birthday Tobiloba
+-Divine
+</div>
+</div>
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 10
+<div class="letter">
+Dear Tobiloba<br><br>
+Oluwatobilobaa, hiii how are you doinggg, its your son MOJOLAOLUWA WILLIAMS 😂heir to the WILLIAMS billions and enterprise, well I ordered three birkin bags for your birthday but there seems to be a little issue with the shipment from ITALY anyways I have that under control but your ferrari is on the way hehe.  So till those arrive, I wish you happy birthday 🥳🥳long life good health and prosperity, you’re such an amazing person and an amazing friend right from the time we met in anchor, and we miraculously came up with our billionaire fantasy the WILLIAMS FAMILY, 😂😂😂imagination wan kill us, I pray on this day henceforth you get everything you deserve and God continues to bless you and fulfill your heart desires, keep being the amazing person you are and never stop shinning dear. Happy 18th birthday  dearr🥳🥳have a wonderful day ahead.
+</div>
+</div>
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 11
+<div class="letter">
+Dear Tobiloba,<br><br>
+Happy birthday Oluwatobiloba. May the Lord grant you long life, good health, and abundant blessings. May this new age bring you greater joy and peace.Time and distance might have quieted our chats, but I still remember you fondly and hope life’s been treating you well. Enjoy your special day and have a wonderful celebration.
+    Daniel
+</div>
+</div>
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 12
+<div class="letter">
+Dear Tobiloba,<br><br>
+Happy 18th Birthday Tobiii!! 🎉❤️❤️
+
+Okay, so I can’t believe you're 18 already. I miss you so much since you left, your random outbursts, our shared love of Hamilton and you and Favour’s drama😂, things are just not the same without you and honestly that says everything.
+You are one of the most fun people I have ever met in my life but that's literally why everyone loves you. You make everything better just by being there and you always had gist fr🥹.
+I hope your birthday is as big and loud and fun as you are. You deserve every single second of it.
+I love you always Tobesssss💋
+
+Happy birthday ML, enjoy 18!!❤️❤️💕
+
+Love Mercy🌸❤️
+</div>
+</div>
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 13
+<div class="letter">
+Dear Tobiloba,<br><br>
+Happy Birthday my love 🎉
+On this special day, I want to celebrate the wonderful person you are. You’ve grown beautifully, and I am so proud of the bright, kind, and talented young lady you’re becoming. I pray that this new year of your life brings you success in everything you set your hands to do. May you grow in wisdom, confidence, and all the areas that truly matter,
+you’ve shown so much goodness and maturity, and I’m grateful for the joy you bring. Keep shining, keep learning, and keep believing in yourself, your future is full of amazing possibilities.
+Wishing you happiness, blessings, and a purposeful journey ahead.
+Enjoy your day to the fullest darling 💖 
+With warm regards,
+[Oluwakemisola].
+</div>
+</div>
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 14
+<div class="letter">
+Dear Tobiloba,<br><br>
+Dear Oluwatobiloba,
+
+Happy Birthday! 🎉
+
+On this special day, I just want to take a moment to remind you how truly important you are to me. Your friendship means more than words can fully express. You’ve been such a wonderful part of my life—someone who brings kindness, laughter, and genuine support whenever it’s needed.
+          I’m really grateful for all the moments we’ve shared and for the kind of friend you are. You have a way of making people feel valued and understood, and that’s something very rare and special. I hope today brings you the same joy and happiness that you bring to the people around you.
+May this new year of your life be filled with beautiful opportunities, success in everything you do, and countless reasons to smile. Never forget how amazing you are and how much you mean to those who are lucky enough to know you—including me.
+Happy birthday once again! 🎂✨ I’m wishing you a day full of love, celebration, and unforgettable moments.
+
+Your friend,
+Jadesola❤️
+</div>
+</div>
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 15
+<div class="letter">
+Dear Tobiloba,<br><br>
+🥳 Happy 18th birthday, Tobi! 🎉
+
+Dear Tobi,
+
+As you turn 18, Today I wish you every good thing of life sending you virtual hug and lots of love. You're not just growing older, you're growing into an amazing, smart, and incredible person.I'm grateful for times spent and memories shared together, I also wish you greater heights and anything you wish for, I'm so lucky to call you my friend.
+
+Happy legality ❤️🌹
+-Kemzy
+</div>
+</div>
+
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 16
+<div class="letter">
+Dear Isabella,<br><br>
+Happy birthday to you tobiiii, you're such an awesome friend and genuinely one of the funniest people i knowww. I really love the fact that you know how to bring everyone together, and i'm wishing you long life, prosperity and 1 billon dollars 😝😝❤️
+Happy 18th birthday twinn, you're finally legal.
+( you can drink alcohol now 😂💕
+ -Fred
+</div>
+</div>
+
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 17
+<div class="letter">
+Dear Tobiloba,<br><br>
+Hey Tobi, happy birthday to an incredible friend who's always been there to lend a listening ear and offer words of wisdom! I'm so grateful for our laughter-filled moments and the adventures we've shared. Wishing you a year filled with joy, love, and all your heart's desires
+-Enoch
+</div>
+</div>
+
+
+<div class="envelope" onclick="openLetter(this)">
+💌 Letter 18
+<div class="letter">
+Dear Tobiloba,<br><br>
+imagine me saying this in my typically philip voice
+Happy birthday to a friend 
+Long Life and prosperity 
+Many more years to come 
+I see you going places 
+Enjoy your day 
+-Philip
+</div>
+</div>
+
+
+</div>
+
+<script>
+
+function openLetter(el){
+el.classList.toggle("open");
+}
+
+</script>
+
+</body>
+</html>#

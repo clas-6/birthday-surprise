@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome</title>
+
+<style>
+
+body{
+margin:0;
+font-family: Arial;
+text-align:center;
+background:black;
+color:white;
+}
+
+.slideshow{
+position:relative;
+width:100%;
+height:100vh;
+overflow:hidden;
+}
+
+.slide{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover !important;
+object-position:center !important;
+z-index:-1;
+opacity:0;
+transition:opacity 2s ease-in-out;
+}
+
+.active{
+opacity:1;
+}
+
+.overlay{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+text-align:center;
+}
+
+h1{
+font-size: clamp(2rem, 8vw, 3.5rem);
+margin-bottom: clamp(15px, 4vw, 20px);
+}
+
+button{
+padding: clamp(12px, 3vw, 15px) clamp(25px, 6vw, 35px);
+font-size: clamp(16px, 4vw, 18px);
+border:none;
+border-radius:30px;
+background:white;
+color:black;
+cursor:pointer;
+font-weight: 600;
+transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 768px) {
+  .overlay p {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: clamp(1.5rem, 10vw, 2.5rem);
+  }
+}
+
+</style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<div class="slideshow">
+
+<img src="photo1.jpeg" class="slide active">
+<img src="photo7.jpeg" class="slide">
+<img src="photo4.jpeg" class="slide">
+<img src="photo2.jpeg" class="slide">
+<img src="photo11.jpeg" class="slide">
+<img src="photo12.jpeg" class="slide">
+
+<div class="overlay">
+<h1>For Tobiloba </h1>
+<p>A small journey through memories</p>
+
+<a href="index.html">
+<button>Start the Surprise 💌</button>
+</a>
+
+</div>
+
+</div>
+
+<script>
+
+let slides = document.querySelectorAll(".slide");
+let index = 0;
+
+setInterval(()=>{
+slides[index].classList.remove("active");
+
+index = (index + 1) % slides.length;
+
+slides[index].classList.add("active");
+
+},3000);
+
+</script>
+
+</body>
+</html>
